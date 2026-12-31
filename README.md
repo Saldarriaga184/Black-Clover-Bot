@@ -23,3 +23,41 @@
 
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=ff91a4&height=120&section=footer"/>
 
+# 🍀 Black Clover Bot
+
+Bot de WhatsApp Multi-Device (`@whiskeysockets/baileys`) modular y listo para correr desde **Termux** en Android (como tu Infinix Note 50 Pro), diseñado para grupos, descargas, stickers con audio, niveles y diversión.
+
+- **Creador:** D.E.S.N-OFC17 (Daniel)
+- **Fecha de creación:** 24/12/2026
+- **Cumpleaños del creador:** 12/12/2004
+- **Prefijo por defecto:** `.`
+
+---
+
+## 🌐 Redes Sociales y Comunidad
+
+- **Instagram:** https://instagram.com/d.e.s.n_official18
+- **TikTok:** https://tiktok.com/@d.e.s.n_official17
+- **Facebook:** https://facebook.com/tu_perfil
+- **YouTube:** https://youtube.com/@tu_canal
+- **Free Fire ID:** `1234567890` *(actualízalo en `config.js`)*
+
+---
+
+## 💸 Donaciones y Apoyo
+
+Si el bot te sirve o quieres apoyar el mantenimiento del proyecto:
+
+- **Banco Pichincha:** Cuenta de ahorros `XXXXXXXXXX` *(A nombre de Daniel)*
+- **PayPal:** https://paypal.me/tu_usuario
+
+¡Gracias por apoyar el desarrollo de **Black Clover Bot**!
+
+---
+
+## 📦 Instalación Directa en Termux
+
+### Opción 1: Clonar desde GitHub e instalar
+
+```bash
+pkg update -y && pkg install -y git nodejs ffmpeg imagemagick && git clone [https://github.com/D-E-S-N-OFICIAL17/Black-Clover-Bot.git](https://github.com/D-E-S-N-OFICIAL17/Black-Clover-Bot.git) && cd Black-Clover-Bot && chmod +x install.sh && bash install.sh && npm start
