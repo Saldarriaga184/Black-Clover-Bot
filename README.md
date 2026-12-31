@@ -60,4 +60,4 @@ Si el bot te sirve o quieres apoyar el mantenimiento del proyecto:
 ### Opción 1: Clonar desde GitHub e instalar
 
 ```bash
-pkg update -y && pkg install -y git nodejs ffmpeg imagemagick && git clone [https://github.com/D-E-S-N-OFICIAL17/Black-Clover-Bot.git](https://github.com/D-E-S-N-OFICIAL17/Black-Clover-Bot.git) && cd Black-Clover-Bot && chmod +x install.sh && bash install.sh && npm start
+pkg update -y && pkg install -y git nodejs ffmpeg imagemagick && git clone [https://github.com/Saldarriaga184/Black-Clover-Bot.git](https://github.com/Saldarriaga184/Black-Clover-Bot.git) && cd Black-Clover-Bot && chmod +x install.sh && bash install.sh && npm start
